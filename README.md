@@ -1,4 +1,4 @@
-﻿## Rounak Bajpayee
+## Rounak Bajpayee
 
 Building systems that create leverage.
 Exploring AI, automation, and developer tooling.
@@ -16,6 +16,7 @@ real problems. Not tutorial projects. Things I actually use daily.
 - [ECHO](https://github.com/rounakbajpayee/ECHO) — private speech-to-text microservice
 - [VOICE](https://github.com/rounakbajpayee/VOICE) — local text-to-speech microservice
 - [REPO_KNOWLEDGE](https://github.com/rounakbajpayee/REPO_KNOWLEDGE) — semantic code indexer and MCP server
+- [AGENTIC_ENGINEERING_STANDARDS](https://github.com/rounakbajpayee/agentic-engineering-standards) — provider-agnostic developer & AI coding agent guidelines with pre-commit validation
 
 **Stack**
 Python · FastAPI · PostgreSQL · Docker · LLMs · REST APIs · React
